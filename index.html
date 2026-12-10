@@ -3,16 +3,20 @@
 	<head>
 		<title>Seren Lowy software consultant</title>
 		<meta charset="UTF-8" />
-		<meta name="name" content="ETHIC-CDT Client UI" />
-		<meta name="description" content="ETHIC-CDT Client UI"/>
+		<meta name="name" content="Consultant Homepage" />
+		<meta name="description" content="Consultant Homepage"/>
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="stylesheet" type="text/css" href="index.css"/>
 		<script type="module" src="index.js"></script>
 	</head>
 
 	<body>
-		<div class="main-area">
-			<div class="brand-container">
+		@@include('./nav.html', {
+			"title": "Home",
+			"quick_link": "Contact"
+		})
+		<div class="main-area flex-center">
+			<div class="brand-container flex-center">
 				<img class="avatar" src="assets/selfie avatar 1.jpg"/>
 		  		<div class="block">
 		  			<div class="brand-text">

@@ -24,19 +24,66 @@ h3 {
   font-weight: normal;
 }
 
-.main-area {
-  height: 100%;
+.flex-center {
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
+.nav-main {
+  height: 8%;
+  width: 100%;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 200%;
+}
+
+.nav-content {
+  height: 75%;
+  width: 98%;
+  gap: 1%;
+}
+
+.nav-section {
+  height: 100%;
+}
+
+.nav-title-area {
+  width: 80%;
+}
+
+.nav-title {
+  height: 100%;
+  width: 100%;
+  background-color: #ffd8ce;
+}
+
+.nav-links-area {
+  height: 100%;
+  width: 20%;
+}
+
+.nav-links {
+  height: 100%;
+  width: 100%;
+  background-color: #ffd8ce;
+}
+
+.nav-quick-link {
+  width: 75%;
+}
+
+.nav-menu {
+  width: 25%;
+}
+
+.main-area {
+  height: 90%;
+}
+
 .brand-container {
   height: 40%;
   width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   gap: 5%;
 }
 
