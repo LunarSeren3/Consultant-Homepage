@@ -39,7 +39,7 @@ h3 {
 }
 
 .nav-content {
-  height: 75%;
+  height: 60%;
   width: 98%;
   gap: 1%;
 }
@@ -84,21 +84,33 @@ h3 {
 .brand-container {
   height: 40%;
   width: 100%;
+  flex-direction: row;
   gap: 5%;
 }
 
-.block {
-  display: block;
-  text-align: center;
-}
-
 .brand-text {
+  height: 100%;
+  max-width: 100%;
+  flex-direction: column;
+  text-align: center;
   font-family: sans-serif;
   font-size: 300%;
+  text-wrap: nowrap;
 }
 
 .avatar {
   max-height: 100%;
   max-width: 40%;
   border-radius: 50%;
+}
+
+@media screen and (max-aspect-ratio: 4/5) {
+  .brand-container { flex-direction: column;  }
+  .nav-title-area { width: 75%; }
+  .nav-links-area { width: 25%; }
+}
+
+@media screen and (min-aspect-ratio: 4/3) {
+  .nav-title-area { width: 85%; }
+  .nav-links-area { width: 15%; }
 }
